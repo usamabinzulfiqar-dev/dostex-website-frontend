@@ -1,6 +1,6 @@
 # Dostex website, front end
 
-The public page of [thedostex.com](https://thedostex.com), a software house. By Usama Bin Zulfiqar.
+The public page of [thedostex.com](https://thedostex.com), a software house. Developed by [Dostex](https://thedostex.com) and [Usama Bin Zulfiqar](https://github.com/usamabinzulfiqar-dev).
 
 - **Opening film:** [site/assets/film/film.js](site/assets/film/film.js) models a 1990s desk and a city made of code in three.js, and moves the camera with the scroll. Visitors without WebGL, or who prefer less motion, get a still picture.
 - **Page:** hand-written HTML, CSS and JavaScript, with no framework: [index.html](site/index.html), [site.css](site/site.css), [site.js](site/site.js).
